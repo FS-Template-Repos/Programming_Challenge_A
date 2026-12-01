@@ -21,11 +21,12 @@ if(UNIX AND NOT APPLE)
 
     find_package(X11 REQUIRED)
     include_directories(${X11_INCLUDE_DIR})
-    target_link_libraries(Programming_Challenge_A ${X11_LIBRARIES})
 
     add_executable(Programming_Challenge_A 
                    gateware-main/Gateware.h 
                    main.cpp)
+
+    target_link_libraries(Programming_Challenge_A ${X11_LIBRARIES})
 
 endif()
 
